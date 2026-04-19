@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 222 47% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 8%;
+
+    --primary: 222 47% 11%;
+    --primary-foreground: 40 33% 98%;
+
+    --secondary: 40 20% 94%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 40 20% 94%;
+    --muted-foreground: 222 15% 45%;
+
+    --accent: 28 90% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --trick: 142 55% 42%;
+    --trick-foreground: 0 0% 100%;
+    --trick-bg: 142 50% 95%;
+    --trick-border: 142 40% 80%;
+
+    --highlight: 45 95% 88%;
+    --highlight-foreground: 30 80% 25%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 33% 98%;
+
+    --border: 222 15% 90%;
+    --input: 222 15% 90%;
+    --ring: 222 47% 11%;
+
+    --radius: 1rem;
+
+    --shadow-soft: 0 1px 2px hsl(222 47% 8% / 0.04), 0 4px 12px hsl(222 47% 8% / 0.04);
+    --shadow-card: 0 2px 4px hsl(222 47% 8% / 0.04), 0 8px 32px hsl(222 47% 8% / 0.06);
+    --shadow-glow: 0 0 0 1px hsl(28 90% 55% / 0.1), 0 8px 32px hsl(28 90% 55% / 0.15);
+
+    --gradient-hero: radial-gradient(ellipse 80% 50% at 50% 0%, hsl(28 90% 55% / 0.12), transparent 70%);
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 40 30% 96%;
+
+    --card: 222 40% 9%;
+    --card-foreground: 40 30% 96%;
+
+    --popover: 222 40% 9%;
+    --popover-foreground: 40 30% 96%;
+
+    --primary: 40 30% 96%;
+    --primary-foreground: 222 47% 8%;
+
+    --secondary: 222 30% 14%;
+    --secondary-foreground: 40 30% 96%;
+
+    --muted: 222 30% 14%;
+    --muted-foreground: 222 15% 65%;
+
+    --accent: 28 90% 60%;
+    --accent-foreground: 222 47% 8%;
+
+    --trick: 142 60% 55%;
+    --trick-foreground: 222 47% 8%;
+    --trick-bg: 142 40% 12%;
+    --trick-border: 142 40% 25%;
+
+    --highlight: 45 80% 22%;
+    --highlight-foreground: 45 95% 85%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 40 30% 96%;
+
+    --border: 222 30% 18%;
+    --input: 222 30% 18%;
+    --ring: 40 30% 96%;
+
+    --shadow-soft: 0 1px 2px hsl(0 0% 0% / 0.3), 0 4px 12px hsl(0 0% 0% / 0.2);
+    --shadow-card: 0 2px 4px hsl(0 0% 0% / 0.3), 0 8px 32px hsl(0 0% 0% / 0.25);
+    --shadow-glow: 0 0 0 1px hsl(28 90% 60% / 0.2), 0 8px 32px hsl(28 90% 60% / 0.2);
+
+    --gradient-hero: radial-gradient(ellipse 80% 50% at 50% 0%, hsl(28 90% 60% / 0.15), transparent 70%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  .font-serif {
+    font-family: 'Instrument Serif', serif;
+  }
+}
+
+@layer utilities {
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .bg-hero-gradient { background-image: var(--gradient-hero); }
+}
